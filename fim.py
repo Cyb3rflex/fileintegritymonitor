@@ -5,6 +5,8 @@ import sys
 import time
 
 
+import utils.transport
+import utils.session
 def calculate_sha256(filepath):
     """Calculates the SHA-256 hash of a given file."""
     sha256_hash = hashlib.sha256()
